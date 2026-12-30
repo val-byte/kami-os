@@ -105,9 +105,7 @@ modules:
            - io.github.kolunmi.Bazaar
            - org.equicord.equibop
            - org.gnome.TextEditor
-        remove:
-           - org.gnome.eog
-   
+
   - type: gnome-extensions
     install:
       - AppIndicator and KStatusNotifierItem Support
